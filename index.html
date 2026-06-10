@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="utf-8">
+  <title>welcome to pralekh | Transparent Deal</title>
+  <!-- SEO Meta Tags-->
+  <meta name="description" content="Get Your Documentation Done Easily.">
+  <meta name="keywords" content="Pralekh , Document">
+  <meta name="author" content="">
+  <!-- Viewport-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Favicon and Touch Icons-->
+  <link rel="apple-touch-icon" sizes="180x180" href="img/logo/pralekhlogo-2.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/logo/pralekhlogo-2.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/logo/pralekhlogo-2.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="mask-icon" color="#5bbad5" href="safari-pinned-tab.svg">
+  <meta name="msapplication-TileColor" content="#766df4">
+  <meta name="theme-color" content="#ffffff">
+  <!-- Page loading styles-->
+  <style>
+    .page-loading {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-transition: all .4s .2s ease-in-out;
+      transition: all .4s .2s ease-in-out;
+      background-color: #fff;
+      opacity: 0;
+      visibility: hidden;
+      z-index: 9999;
+    }
+
+    .page-loading.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .page-loading-inner {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      -webkit-transform: translateY(-50%);
+      transform: translateY(-50%);
+      -webkit-transition: opacity .2s ease-in-out;
+      transition: opacity .2s ease-in-out;
+      opacity: 0;
+    }
+
+    .page-loading.active>.page-loading-inner {
+      opacity: 1;
+    }
+
+    .page-loading-inner>span {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: normal;
+      color: #737491;
+    }
+
+    .page-spinner {
+      display: inline-block;
+      width: 2.75rem;
+      height: 2.75rem;
+      margin-bottom: .75rem;
+      vertical-align: text-bottom;
+      border: .15em solid #766df4;
+      border-right-color: transparent;
+      border-radius: 50%;
+      -webkit-animation: spinner .75s linear infinite;
+      animation: spinner .75s linear infinite;
+    }
+
+    @-webkit-keyframes spinner {
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes spinner {
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+  <!-- Page loading scripts-->
+  <script>
+    (function () {
+      window.onload = function () {
+        var preloader = document.querySelector('.page-loading');
+        preloader.classList.remove('active');
+        setTimeout(function () {
+          preloader.remove();
+        }, 2000);
+      };
+    })();
+
+  </script>
+  <!-- Vendor Styles-->
+  <link rel="stylesheet" media="screen" href="vendor/simplebar/dist/simplebar.min.css" />
+  <link rel="stylesheet" media="screen" href="vendor/tiny-slider/dist/tiny-slider.css" />
+  <link rel="stylesheet" media="screen" href="vendor/lightgallery.js/dist/css/lightgallery.min.css" />
+  <!-- Main Theme Styles + Bootstrap-->
+  <link rel="stylesheet" media="screen" href="css/theme.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" media="screen" href="css/styles.css">
+
+  <!-- Google tag (gtag.js) -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-JRQ7D2JNYS"></script>
+    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-JRQ7D2JNYS'); </script> -->
+  <!-- Google Tag Manager -->
+  <!-- <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-52LHZ55Z');</script> -->
+  <!-- End Google Tag Manager -->
+
+</head>
+<!-- Body-->
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-52LHZ55Z" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript> -->
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Page loading spinner-->
+  <div class="page-loading active">
+    <div class="page-loading-inner">
+      <div class="page-spinner"></div><span>Loading...</span>
+    </div>
+  </div>
+  <main class="page-wrapper">
+    <!-- Sign In Modal-->
+    <div class="modal fade" id="modal-login" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content border-0 overflow-hidden ">
+          <!-- Overlay for Modal Header -->
+          <div class="modal-overlay">
+            <p class="overlay-text"> <span class="h3 text-white">Stay Tuned!</span> <br> GymCloudSuite is
+              Launching
+              Soon. Get Ready to Elevate Your Fitness/Gym
+              Business</p>
+          </div>
+          <div class="view show" id="modal-signin-view">
+            <div class="modal-header border-0 bg-dark px-4">
+              <h4 class="modal-title text-light">Login</h4>
+              <button class="btn-close btn-close-white" type="button" data-bs-dismiss="modal"
+                aria-label="btn-close "></button>
+            </div>
+            <div class="modal-body px-4">
+              <p class="fs-ms text-muted">Login in to your account using email and password provided
+                during
+                registration.
+              </p>
+              <form class="needs-validation" novalidate>
+                <div class="mb-3">
+                  <div class="input-group"><i
+                      class="ai-mail position-absolute top-50 start-0 translate-middle-y ms-3"></i>
+                    <input class="form-control rounded" type="email" placeholder="Email" required>
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <div class="input-group"><i
+                      class="ai-lock position-absolute top-50 start-0 translate-middle-y ms-3"></i>
+                    <div class="password-toggle w-100">
+                      <input class="form-control" type="password" placeholder="Password" required>
+                      <label class="password-toggle-btn" aria-label="Show/hide password">
+                        <input class="password-toggle-check" type="checkbox"><span
+                          class="password-toggle-indicator"></span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-3 mb-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="keep-signed">
+                    <label class="form-check-label fs-sm" for="keep-signed">Keep me signed
+                      in</label>
+                  </div><a class="nav-link-style fs-ms" href="password-recovery.html">Forgot
+                    password?</a>
+                </div>
+                <button class="btn btn-primary d-block w-100" type="submit">Login</button>
+                <p class="fs-sm pt-3 mb-0">Don't have an account? <a href='#' class='fw-medium'
+                    data-view='#modal-signup-view'>Sign up</a></p>
+              </form>
+            </div>
+          </div>
+          <div class="view" id="modal-signup-view">
+            <div class="modal-header border-0 bg-dark px-4">
+              <h4 class="modal-title text-light">Enquiry</h4>
+              <button class="btn-close btn-close-white" type="button" data-bs-dismiss="modal"
+                aria-label="btn-close"></button>
+            </div>
+            <div class="modal-body px-4">
+              <p class="fs-ms text-muted">Registration takes less than a minute but gives you full control
+                over your
+                orders.</p>
+              <form class="needs-validation" novalidate>
+                <div class="mb-3">
+                  <input class="form-control" type="text" placeholder="Full name" required>
+                </div>
+                <div class="mb-3">
+                  <input class="form-control" type="text" placeholder="Email" required>
+                </div>
+                <div class="mb-3 password-toggle">
+                  <input class="form-control" type="password" placeholder="Password" required>
+                  <label class="password-toggle-btn" aria-label="Show/hide password">
+                    <input class="password-toggle-check" type="checkbox"><span class="password-toggle-indicator"></span>
+                  </label>
+                </div>
+                <div class="mb-3 password-toggle">
+                  <input class="form-control" type="password" placeholder="Confirm password" required>
+                  <label class="password-toggle-btn" aria-label="Show/hide password">
+                    <input class="password-toggle-check" type="checkbox"><span class="password-toggle-indicator"></span>
+                  </label>
+                </div>
+                <button class="btn btn-primary d-block w-100" type="submit">Sign up</button>
+                <p class="fs-sm pt-3 mb-0">Already have an account? <a href='#' class='fw-medium'
+                    data-view='#modal-signin-view'>Sign in</a></p>
+              </form>
+            </div>
+          </div>
+          <div class="modal-body text-center px-4 pt-2 pb-4">
+            <hr class="my-0">
+            <p class="fs-sm fw-medium text-heading pt-4">Or sign in with</p><a
+              class="btn-social bs-facebook bs-lg mx-1 mb-2" href="#"><i class="ai-facebook"></i></a><a
+              class="btn-social bs-twitter bs-lg mx-1 mb-2" href="#"><i class="ai-twitter"></i></a><a
+              class="btn-social bs-instagram bs-lg mx-1 mb-2" href="#"><i class="ai-instagram"></i></a><a
+              class="btn-social bs-google bs-lg mx-1 mb-2" href="#"><i class="ai-google"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Sign In Modal-->
+    <!-- Modal Enquiry -->
+    <div class="modal fade" id="modal-Enquiry" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+        <div class="modal-content border-0">
+          <div class="modal-header border-0 bg-dark px-4">
+            <h4 class="modal-title text-light">Enquiry Now</h4>
+            <button class="btn-close btn-close-white" type="button" data-bs-dismiss="modal"
+              aria-label="btn-close"></button>
+          </div>
+          <div class="modal-body px-4 py-3">
+            <p class="fs-ms text-muted">Please fill out the form below with your personal and business
+              details. This
+              will help us get in touch with you regarding your enquiry.</p>
+            <form class="needs-validation" novalidate>
+              <!-- Personal Details -->
+              <div class="row g-2 mb-3">
+                <h5 class="p-0 mb-0">Personal Details</h5>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Name" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Address" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="City" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="District" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="State" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Pin Code" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Mobile No" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Alternate Mobile No (Optional)">
+                </div>
+                <div class="col-md-12">
+                  <input class="form-control form-control-sm" type="email" placeholder="Email (Optional)">
+                </div>
+              </div>
+              <!-- Business Details -->
+              <div class="row g-2 mb-3">
+                <h5 class="p-0 mb-0">Business Details</h5>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Gym / Fitness Centre Name"
+                    required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Business Address" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="City" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="District" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="State" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Pin Code" required>
+                </div>
+                <div class="col-md-12">
+                  <select class="form-control form-control-sm" required>
+                    <option value="" disabled selected>Select Plan</option>
+                    <!-- Add plan options here -->
+                    <option value="plan1">Plan 1</option>
+                    <option value="plan2">Plan 2</option>
+                    <option value="plan3">Plan 3</option>
+                  </select>
+                </div>
+              </div>
+              <!-- Submit Button -->
+              <div class="d-flex align-items-center">
+                <button class="btn btn-primary d-block w-100" type="submit">Submit</button>
+                <button class="btn btn-secondary d-block w-100 ms-4" type="submit" disabled>Make
+                  Payment</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="popNotification" tabindex="-1" role="dialog">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header d-flex align-items-center position-relative">
+
+            <h3 class="modal-title mx-auto text-center m-0"
+              style="position: absolute; left: 50%; transform: translateX(-50%); color: #ffc107 !important;">Welcome!</h3>
+            <button class="btn-close ms-auto" type="button" data-bs-dismiss="modal"
+              aria-label="btn-close" style="filter: invert(1) brightness(200%); position: relative; z-index: 1;"></button>
+          </div>
+          <div class="modal-body">
+            <div class="d-flex align-items-center justify-content-center flex-column text-center">
+              <p class="mb-1" style="color: rgba(255,255,255,0.75); font-size: 0.9rem;">Your documents. Sorted.</p>
+              <h5 class="mb-3" style="color: #ffffff;">Download the <b style="color: #fe6000;">Pralekh</b> App</h5>
+              <div class="d-flex flex-wrap justify-content-center mt-1">
+                <a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank">
+                  <img src="img/pralekh/Google-play (1).png" alt="Download on Google Play" class="mr-1 mb-1 mb-sm-0" width="200">
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Navbar (Floating dark)-->
+    <!-- Remove "navbar-sticky" class to make navigation bar scrollable with the page.-->
+    <header class="header navbar navbar-expand-lg navbar-light navbar-floating navbar-sticky" data-scroll-header
+      data-fixed-element>
+      <div class="container px-0 px-xl-3">
+        <button class="navbar-toggler ms-n2 me-2" type="button" data-bs-toggle="offcanvas"
+          data-bs-target="#primaryMenu"><span class="navbar-toggler-icon"></span></button><a
+          class="navbar-brand flex-shrink-0 order-lg-1 mx-auto ms-lg-0 pe-lg-2 me-lg-4" href="index.html"
+          style="display: flex; align-items: center;">
+          <span class="logo-default"
+            style="display: inline-flex; flex-direction: column; align-items: center; line-height: 1;">
+            <img src="img/logo/logopra1.png" alt="Pralekh">
+          </span>
+          <span class="logo-stuck" style="display: inline-flex; align-items: center;">
+            <img class="me-2" src="img/logo/logopra-removebg-preview.png" alt="Pralekh">
+            
+          </span>
+        </a>
+        <div class="d-flex align-items-center order-lg-3 ms-lg-auto">
+          <a class="btn pralekh-btn-orange rounded-pill ms-3 d-none d-lg-inline-block px-4"
+            href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank"><i
+              class="ai-download me-2"></i> Download App</a>
+        </div>
+        <div class="offcanvas offcanvas-collapse order-lg-2" id="primaryMenu">
+          <div class="offcanvas-header navbar-shadow">
+            <img src="img/logo/logopra1.png" alt="Pralekh" style="max-height: 40px;" class="mt-1 mb-0">
+            <button class="btn-close lead" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <!-- Menu-->
+            <ul class="navbar-nav mx-auto w-100 justify-content-center">
+
+              <li class="nav-item "><a class="nav-link" href="index.html">How It Works</a></li>
+              <li class="nav-item"><a class="nav-link" href="why-pralekh-exists.html">Why Pralekh Exists</a></li>
+              <li class="nav-item"><a class="nav-link" href="become-a-partner.html">Become a Partner</a></li>
+              <li class="nav-item "><a class="nav-link" href="services.html">Services</a></li>
+              <li class="nav-item "><a class="nav-link" href="faq.html">FAQ</a></li>
+              <li class="nav-item "><a class="nav-link" href="blogs.html">Blogs</a></li>
+              <li class="nav-item active"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <li class="nav-item mt-4 text-center d-lg-none"><a class="btn pralekh-btn-orange rounded-pill px-4" href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank" style="display: block; width: 90%; margin: 0 auto;"><i class="ai-download me-2"></i> Download App</a></li>                
+                
+            </ul>
+            </li>
+
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Page content-->
+
+    <!-- Hero-->
+    <section class="container py-7 mt-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-center text-lg-start">
+          <span class="badge pralekh-badge rounded-pill mb-3 py-2 px-3"><i class="ai-circle me-2"></i>NOW LIVE IN
+            PUNE</span>
+          <h1 class="display-3 pralekh-hero-title mb-4">
+            One App <br>
+            For <span class="pralekh-text-orange">All</span> <br>
+            <span class="pralekh-text-orange">Documents.</span> <br>
+            From Home.
+          </h1>
+          <p class="fs-lg text-light opacity-70 mb-5">
+            PAN Card to ITR Filing, Rent Agreement to Property Papers get everything done at your doorstep. Verified
+            local experts handle it all.
+          </p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start mb-5">
+            <a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank"
+              class="btn pralekh-btn-orange rounded-pill btn-lg me-sm-4 mb-3 mb-sm-0"><i class="ai-download me-2"></i>
+              Download Free App</a>
+            <a href="become-a-partner.html" class="btn btn-outline-light rounded-pill btn-lg px-4"
+              style="border-color: rgba(255,255,255,0.3);">Join as Partner <i class="ai-arrow-right ms-2"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-6 d-none d-lg-block text-center">
+          <div class="pralekh-mockup-container">
+            <div class="pralekh-mockup-notch"></div>
+            <div style="padding: 40px 20px;">
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="text-start">
+                  <span class="fs-xs text-light opacity-50">Good morning</span>
+                  <h5 class="text-light mb-0 fs-sm">Rahul D.</h5>
+                </div>
+                <div class="pralekh-bg-orange-subtle rounded-circle d-flex align-items-center justify-content-center"
+                  style="width: 30px; height: 30px; border: 1px solid rgba(253,126,20,0.5);">
+                  <span class="pralekh-text-orange fs-xs fw-bold">RD</span>
+                </div>
+              </div>
+              <div class="pralekh-bg-orange rounded-3 p-3 text-start mb-4"
+                style="background: linear-gradient(135deg, #fe6000 0%, #d95e00 100%) !important;">
+                <span class="fs-xs text-white opacity-80">Active Order</span>
+                <h4 class="text-white mb-1 mt-1">Income Tax Return</h4>
+                <div class="d-flex justify-content-between align-items-end mt-3">
+                  <span class="badge bg-white text-dark py-1">Assigned to CA</span>
+                  <span class="fs-sm text-white fw-bold">₹999</span>
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="card border-0 bg-transparent"
+                    style="background-color: rgba(255,255,255,0.05) !important; border-radius: 1rem;">
+                    <div class="card-body p-3">
+                      <div
+                        class="pralekh-bg-orange-subtle rounded d-flex align-items-center justify-content-center mb-2 mx-auto"
+                        style="width: 40px; height: 40px;">
+                        <i class="ai-file-text pralekh-text-orange fs-lg"></i>
+                      </div>
+                      <h6 class="fs-sm text-light mb-0">PAN Card</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card border-0 bg-transparent"
+                    style="background-color: rgba(255,255,255,0.05) !important; border-radius: 1rem;">
+                    <div class="card-body p-3">
+                      <div
+                        class="pralekh-bg-orange-subtle rounded d-flex align-items-center justify-content-center mb-2 mx-auto"
+                        style="width: 40px; height: 40px;">
+                        <i class="ai-home pralekh-text-orange fs-lg"></i>
+                      </div>
+                      <h6 class="fs-sm text-light mb-0">Rent Agr.</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card border-0 bg-transparent"
+                    style="background-color: rgba(255,255,255,0.05) !important; border-radius: 1rem;">
+                    <div class="card-body p-3">
+                      <div
+                        class="pralekh-bg-orange-subtle rounded d-flex align-items-center justify-content-center mb-2 mx-auto"
+                        style="width: 40px; height: 40px;">
+                        <i class="fa-solid fa-car pralekh-text-orange fs-lg"></i>
+                      </div>
+                      <h6 class="fs-sm text-light mb-0">RTO Service</h6>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="card border-0 bg-transparent"
+                    style="background-color: rgba(255,255,255,0.05) !important; border-radius: 1rem;">
+                    <div class="card-body p-3">
+                      <div
+                        class="pralekh-bg-orange-subtle rounded d-flex align-items-center justify-content-center mb-2 mx-auto"
+                        style="width: 40px; height: 40px;">
+                        <i class="ai-briefcase pralekh-text-orange fs-lg"></i>
+                      </div>
+                      <h6 class="fs-sm text-light mb-0">GST Reg.</h6>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted Strip -->
+    <section class="border-top border-bottom py-4"
+      style="border-color: rgba(255,255,255,0.1) !important; background-color: rgba(255,255,255,0.02);">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-center justify-content-md-between text-center align-items-center">
+          <div class="px-2 py-2 fs-sm fw-medium text-light"><i class="ai-user-check pralekh-text-orange me-2"></i>
+            Verified Partners Only</div>
+          <div class="px-2 py-2 fs-sm fw-medium text-light"><i class="ai-lock pralekh-text-orange me-2"></i> 100% Secure
+            Payments</div>
+          <div class="px-2 py-2 fs-sm fw-medium text-light"><i class="ai-clock pralekh-text-orange me-2"></i> Expert
+            Assigned Instantly</div>
+          <div class="px-2 py-2 fs-sm fw-medium text-light"><i class="ai-check-circle pralekh-text-orange me-2"></i>
+            Same Day Confirmation</div>
+          <div class="px-2 py-2 fs-sm fw-medium text-light"><i class="ai-folder pralekh-text-orange me-2"></i> Document
+            Locker Included</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="container py-7">
+      <div class="text-center mb-5">
+        <span class="pralekh-section-heading">SIMPLE PROCESS</span>
+        <h2 class="display-4 text-light fw-bold mt-3">3 Steps. That's It.</h2>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 rounded-4 p-4 card-hover" style="background-color: #212634; border: 1px solid rgba(255, 255, 255, 0.05) !important;">
+            <div class="card-body p-2 d-flex flex-column h-100">
+              <div class="fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">01</div>
+              <h3 class="h4 text-light fw-bold mt-2">Download App</h3>
+              <p class="text-light opacity-70 mb-0 mt-2">Download free from Google Play. Login with mobile number, no password needed.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 rounded-4 p-4 card-hover" style="background-color: #212634; border: 1px solid rgba(255, 255, 255, 0.05) !important;">
+            <div class="card-body p-2 d-flex flex-column h-100">
+              <div class="fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">02</div>
+              <h3 class="h4 text-light fw-bold mt-2">Select Your Service</h3>
+              <p class="text-light opacity-70 mb-0 mt-2">Choose from 50+ services. System assigns the right verified expert for your area.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 rounded-4 p-4 card-hover" style="background-color: #212634; border: 1px solid rgba(255, 255, 255, 0.05) !important;">
+            <div class="card-body p-2 d-flex flex-column h-100">
+              <div class="fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">03</div>
+              <h3 class="h4 text-light fw-bold mt-2">Expert Completes It</h3>
+              <p class="text-light opacity-70 mb-0 mt-2">Expert handles your work. Completed documents delivered in app. Payment released only after you confirm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- What We Handle Section -->
+    <section class="container py-7">
+      <div class="text-center mb-6">
+        <span class="pralekh-section-heading">WHAT WE HANDLE</span>
+        <h2 class="display-4 text-light fw-bold mt-3">Every Document You Need.</h2>
+        <p class="fs-lg text-light opacity-70">A comprehensive catalogue of over 50+ services.</p>
+      </div>
+
+      <div class="row pt-2">
+        <!-- Tabs -->
+        <div class="col-12 mb-4 service-tabs-wrapper" data-container-id="home-service-cards-container">
+          <div class="d-inline-flex flex-wrap gap-2 p-1 rounded-pill" style="background-color: #1c2230;">
+            <button class="btn btn-sm rounded-pill service-tab active border-0 px-4 py-2" data-target="personal-docs" style="background-color: #1a1e29; color: #fe6000 !important;">Personal Documents</button>
+            <button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="tax-ca" style="color: #9CA3AF;">Tax &amp; CA</button>
+            <button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="legal-docs" style="color: #9CA3AF;">Legal Documents</button>
+            <button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="property-docs" style="color: #9CA3AF;">Property Documents</button>
+            <button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="rto-services" style="color: #9CA3AF;">RTO Services</button>
+          </div>
+        </div>
+        <div class="col-12 mb-4">
+          <p class="text-muted mb-0" style="font-size: 0.9rem; color: #9CA3AF !important;">Handled by: <span class="fw-medium" style="color: #fe6000 !important;">Mahaseva Kendra</span></p>
+        </div>
+        <!-- Service Cards Container -->
+        <div class="col-12">
+          <div class="row g-4" id="home-service-cards-container">
+            <!-- Dynamic cards will be injected here -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section (Sofa Layout) -->
+    <section class="container py-7">
+      <div class="text-center mb-6">
+        <span class="pralekh-section-heading">HOW IT WORKS</span>
+        <h2 class="display-4 text-light fw-bold mt-3">Your documents. Sorted.</h2>
+        <p class="fs-lg text-light opacity-70">Without leaving your sofa.</p>
+      </div>
+
+      <div class="position-relative">
+        <!-- Connecting Line -->
+        <div class="d-none d-md-block position-absolute"
+          style="left: 50%; top: 0; bottom: 0; width: 2px; background: rgba(255,255,255,0.1); transform: translateX(-50%);">
+        </div>
+
+        <!-- Step 1 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 text-md-end mb-4 mb-md-0">
+            <div class="card pralekh-card d-inline-block text-start w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">01</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Download and You Are In</h3>
+                <p class="text-light opacity-70 mb-0">Open Google Play Store. Search Pralekh. Install. Done. No
+                  complicated setup. No lengthy registration form. Just your mobile number and one OTP — and your
+                  account is ready in under 60 seconds.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">01</span>
+            </div>
+          </div>
+          <div class="col-md-5"></div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 d-none d-md-block"></div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">02</span>
+            </div>
+          </div>
+          <div class="col-md-5 mb-4 mb-md-0">
+            <div class="card pralekh-card w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">02</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Find Your Service. Any Service.</h3>
+                <p class="text-light opacity-70 mb-0">Need to file your ITR? Done. Birth certificate for your newborn?
+                  Done. Rent agreement for your new home? Driving licence? Company registration? Satbara Utara? Browse
+                  over 100 services across Personal, Business, Property, Legal, RTO, and Government categories — all in
+                  one place. Or simply search what you need. We have it.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 text-md-end mb-4 mb-md-0">
+            <div class="card pralekh-card d-inline-block text-start w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">03</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">See Everything Upfront. Pay With Confidence.</h3>
+                <p class="text-light opacity-70 mb-0">The price you see is the price you pay for the service. Full
+                  breakdown shown before you confirm — service fee and GST all visible clearly. Pay instantly through
+                  UPI, debit card, credit card, or net banking. Please note — for certain complex cases, additional
+                  charges may apply if extra documentation, travel, or special processing is required. Your expert will
+                  always inform you before proceeding with any additional cost. No surprises without your knowledge.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">03</span>
+            </div>
+          </div>
+          <div class="col-md-5"></div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 d-none d-md-block"></div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">04</span>
+            </div>
+          </div>
+          <div class="col-md-5 mb-4 mb-md-0">
+            <div class="card pralekh-card w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">04</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Upload Your Documents. We Take It From Here.</h3>
+                <p class="text-light opacity-70 mb-0">A checklist tells you the standard documents required for your
+                  service. Upload them directly inside the app in seconds. Everything you share is fully encrypted and
+                  completely secure. Every case is unique. Depending on your specific situation, your assigned expert
+                  may request a few additional documents to process your service correctly and completely. This is to
+                  make sure your work is done right — the first time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 text-md-end mb-4 mb-md-0">
+            <div class="card pralekh-card d-inline-block text-start w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">05</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Your Local Expert Gets To Work Immediately.</h3>
+                <p class="text-light opacity-70 mb-0">This is where Pralekh is different. Your order does not go to a
+                  random agent sitting in Bangalore or Delhi. It goes to a verified expert in your own pincode — a CA
+                  who files hundreds of Maharashtra returns every year, a lawyer who knows Maharashtra law personally,
+                  an RTO agent who knows your local office inside out. Right expert. Right area. Every time.
+                  Automatically. If they need anything extra from you — a missing document, a quick clarification — they
+                  reach out directly through the app.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">05</span>
+            </div>
+          </div>
+          <div class="col-md-5"></div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 d-none d-md-block"></div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">06</span>
+            </div>
+          </div>
+          <div class="col-md-5 mb-4 mb-md-0">
+            <div class="card pralekh-card w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">06</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Track Every Move. Zero Follow Ups Needed.</h3>
+                <p class="text-light opacity-70 mb-0">No more calling agents to ask "kya hua?" No more wondering if your
+                  work is actually happening. Watch your order move forward in real time. Get notified the moment your
+                  expert accepts, the moment work begins, and the moment it is done. Complete transparency at every
+                  stage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="row align-items-center mb-5 position-relative">
+          <div class="col-md-5 text-md-end mb-4 mb-md-0">
+            <div class="card pralekh-card d-inline-block text-start w-100">
+              <div class="card-body p-4">
+                <div class="d-md-none fw-bold pralekh-text-orange opacity-40 display-4 mb-2" style="font-size: 3rem; font-weight: 800;">07</div>
+                <h3 class="h4 mb-3 pralekh-text-orange">Your Documents Land Directly In The App.</h3>
+                <p class="text-light opacity-70 mb-0">When your service is complete, your expert uploads the finished
+                  documents directly into your order. You get a notification instantly. Open the app. Download your
+                  documents. Use them wherever you need. No courier. No waiting. No office visit.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 d-none d-md-flex justify-content-center position-relative zindex-5">
+            <div class="bg-darker rounded-circle d-flex align-items-center justify-content-center"
+              style="width: 60px; height: 60px; border: 4px solid #1a0f35;">
+              <span class="pralekh-text-orange fw-bold fs-lg">07</span>
+            </div>
+          </div>
+          <div class="col-md-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Guarantees -->
+    <section class="container py-5 mb-5">
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6">
+          <div class="card pralekh-card h-100" style="background-color: rgba(0,0,0,0.15) !important;">
+            <div class="card-body p-5 text-center">
+              <i class="ai-home text-light fs-1 mb-3"></i>
+              <h3 class="h4 text-light mb-3">Need Someone At Your Door?</h3>
+              <p class="text-light opacity-70 mb-0">For selected services we offer doorstep assistance — where your
+                assigned expert visits your home or office for document collection, verification, or submission. Simply
+                select the doorstep option while placing your order.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card pralekh-card h-100" style="background-color: rgba(0,0,0,0.15) !important;">
+            <div class="card-body p-5 text-center">
+              <i class="ai-check-circle text-light fs-1 mb-3"></i>
+              <h3 class="h4 text-light mb-3">Our Cancellation Promise</h3>
+              <p class="text-light opacity-70 mb-0">We work hard to deliver every service. But if for any reason we are
+                unable to fulfil your order from our side — we will inform you immediately and process a full refund
+                directly to your original payment method within 7 to 8 working days. No hassle. No questions asked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="border-top py-7 text-center"
+      style="border-color: rgba(255,255,255,0.05) !important; background: radial-gradient(circle at center, rgba(253,126,20,0.1) 0%, transparent 70%);">
+      <div class="container">
+        <h2 class="display-4 text-light fw-bold mb-4">One App. Every Document.<br><span class="pralekh-text-orange">Zero
+            Hassle.</span></h2>
+        <p class="fs-lg text-light opacity-70 mb-5 max-w-lg mx-auto" style="max-width: 600px;">
+          Download Pralekh today and get your first service done from the comfort of your home.
+        </p>
+        <a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank"
+          class="btn pralekh-btn-orange rounded-pill btn-lg mb-3 px-5">
+          <i class="ai-download me-2"></i> Download on Google Play
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer-->
+    <footer class="footer pt-5 pb-4" style="background-color: #130927 !important;">
+      <div class="container pb-2 text-center text-md-start">
+        <div class="row pt-md-2 pb-3">
+
+          <!-- Column 1: Logo & Info -->
+          <div class="col-lg-3 col-md-4 pb-4">
+            <a class="d-inline-flex align-items-center mb-3 text-decoration-none" href="index.html">
+              <img src="img/logo/logopra1.png" alt="Pralekh" width="160" class="me-2">
+            </a>
+            <p class="fs-sm text-light opacity-70 mb-4 pe-md-3">
+              One App For All Documents
+            </p>
+            <p class="fs-xs text-light opacity-50 mb-1">
+              Taksons Technologies Pvt. Ltd.
+            </p>
+            <p class="fs-xs text-light opacity-50 mb-0">
+              Pune, Maharashtra
+            </p>
+            <div class="d-flex justify-content-center mt-4">
+              <a class="btn-social bs-outline bs-light bs-facebook bs-sm me-2 mb-2" href="#" aria-label="Facebook">
+                <i class="ai-facebook"></i>
+              </a>
+              <a class="btn-social bs-outline bs-light bs-twitter bs-sm me-2 mb-2" href="#" aria-label="Twitter">
+                <i class="ai-twitter"></i>
+              </a>
+              <a class="btn-social bs-outline bs-light bs-instagram bs-sm mb-2"
+                href="https://www.instagram.com/pralekh.app" target="_blank" aria-label="Instagram">
+                <i class="ai-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Services -->
+          <div class="col-lg-3 col-md-3 pt-2 pb-4">
+            <div class="widget widget-light">
+              <h5 class="widget-title mb-4 text-white fw-bold">Services</h5>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Personal
+                    Documents</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Tax & ITR</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Legal Documents</a>
+                </li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Property
+                    Documents</a></li>
+                <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="services.html">RTO Services</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 3: Company -->
+          <div class="col-lg-3 col-md-2 pt-2 pb-4">
+            <div class="widget widget-light">
+              <h5 class="widget-title mb-4 text-white fw-bold">Company</h5>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="why-pralekh-exists.html">About
+                    Pralekh</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="become-a-partner.html">Become a
+                    Partner</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="contact.html">Contact Us</a></li>
+                
+                <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="faq.html">FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 4: Legal -->
+          <div class="col-lg-3 col-md-3 pt-2 pb-4">
+            <div class="widget widget-light">
+              <h5 class="widget-title mb-4 text-white fw-bold">Legal</h5>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="terms-conditions.html">Terms &
+                    Conditions</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="term-and-policy.html">Privacy
+                    Policy</a></li>
+                <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="refund-policy.html">Refund
+                    Policy</a></li>
+                <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="terms-conditions.html">Partner
+                    Agreement</a></li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top button--><a class="btn-scroll-top" href="#top" data-scroll data-fixed-element><span
+        class="btn-scroll-top-tooltip text-muted fs-sm me-2">Top</span><i class="btn-scroll-top-icon ai-arrow-up">
+      </i></a>
+    <!-- Vendor scrits: js libraries and plugins-->
+    <script src="vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="vendor/simplebar/dist/simplebar.min.js"></script>
+    <script src="vendor/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+    <script src="vendor/tiny-slider/dist/min/tiny-slider.js"></script>
+    <script src="vendor/lightgallery.js/dist/js/lightgallery.min.js"></script>
+    <script src="vendor/lg-video.js/dist/lg-video.min.js"></script>
+    <!-- Main theme script-->
+    <script src="js/theme.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var myModal = new bootstrap.Modal(document.getElementById('popNotification'));
+        myModal.show();
+      });
+    </script>
+
+    <!-- Service Documents Modal -->
+    <div class="modal fade" id="serviceDocsModal" tabindex="-1" aria-labelledby="serviceDocsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4" style="background-color: #212634;">
+          <div class="modal-header border-bottom-0 pb-0">
+            <h5 class="modal-title text-white fw-bold fs-4" id="serviceDocsModalTitle">Required Documents</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-3 pb-4">
+            <p class="text-muted fs-sm mb-3">Please ensure you have the following documents ready:</p>
+            <div id="serviceDocsList" class="ps-1">
+                <!-- Documents injected here -->
+            </div>
+            
+            <div class="mt-4 pt-3 border-top" style="border-color: rgba(255,255,255,0.1) !important;">
+                <p class="fs-sm text-light opacity-70 mb-3">Got everything ready?</p>
+                <a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank" class="btn pralekh-btn-orange w-100 rounded-pill">
+                    <i class="ai-download me-2"></i> Download App to Proceed
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  <script src="js/services-data.js"></script>
+  <script src="js/services-renderer.js"></script>
+</body>
+
+</html>

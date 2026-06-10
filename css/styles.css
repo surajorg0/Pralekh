@@ -1,0 +1,1399 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root  {
+    --bs-blue: #0d6efd;
+    --bs-indigo: #6610f2;
+    --bs-purple: #6f42c1;
+    --bs-pink: #d63384;
+    --bs-red: #dc3545;
+    --bs-orange: #ffc107;
+    --bs-yellow: #ffc107;
+    --bs-green: #198754;
+    --bs-teal: #20c997;
+    --bs-cyan: #0dcaf0;
+    --bs-white: #fff;
+    --bs-gray: #6c757d;
+    --bs-gray-dark: #343a40;
+    --bs-primary: #ffc107;
+    --bs-secondary: #76797b;
+    --bs-success: #198754;
+    --bs-info: #0dcaf0;
+    --bs-warning: #ffc107;
+    --bs-danger: #dc3545;
+    --bs-light: #f8f9fa;
+    --bs-dark: #212529;
+    --bs-font-sans-serif: 'Outfit', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --bs-gradient: linear-gradient(to right, #ffc107 0%, #ffc107 30%, #ffc107 100%);
+    --text-primary: #4a154b;
+    --yellow-color: #E3C038;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root:hover {
+    --bs-blue: #0d6efd;
+    --bs-indigo: #6610f2;
+    --bs-purple: #6f42c1;
+    --bs-pink: #d63384;
+    --bs-red: #dc3545;
+    --bs-orange: #ffc107;
+    --bs-yellow: #ffc107;
+    --bs-green: #198754;
+    --bs-teal: #20c997;
+    --bs-cyan: #0dcaf0;
+    --bs-white: #fff;
+    --bs-gray: #6c757d;
+    --bs-gray-dark: #343a40;
+    --bs-primary: #ffc107;
+    --bs-secondary: #76797b;
+    --bs-success: #198754;
+    --bs-info: #0dcaf0;
+    --bs-warning: #ffc107;
+    --bs-danger: #dc3545;
+    --bs-light: #f8f9fa;
+    --bs-dark: #212529;
+    --bs-font-sans-serif: 'Outfit', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --bs-gradient: linear-gradient(to right, #ffc107 0%, #ffc107 30%, #fe6000 100%);
+    --text-primary: #4a154b;
+    --yellow-color: #E3C038;
+}
+
+
+
+.accordion-button:hover {
+    color: #fe6000;
+}
+
+
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .nav-item.active>.nav-link:not(.disabled)  {
+        color: #ffc107;
+    }
+.navbar-expand-lg .navbar-nav .nav-item.active>.nav-link:not(.disabled):hover {
+        color: #fe6000;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-item:hover>.nav-link:not(.disabled) {
+        color: #fe6000;
+    }
+
+    .bg-faded-primary {
+        background-color: rgb(255 150 93 / 8%) !important;
+    }
+
+    [data-nav]::before  {
+        top: 50%;
+        left: 50%;
+        width: .375rem;
+        height: .375rem;
+        margin-top: -0.1875rem;
+        margin-left: -0.1875rem;
+        background-color: #ffc107;
+    }
+[data-nav]::before:hover {
+        top: 50%;
+        left: 50%;
+        width: .375rem;
+        height: .375rem;
+        margin-top: -0.1875rem;
+        margin-left: -0.1875rem;
+        background-color: #fe6000;
+    }
+
+    [data-nav]::after  {
+        top: 0;
+        left: 0;
+        width: .75rem;
+        height: .75rem;
+        transform: scale(0.5);
+        border: .125rem solid #ffc107;
+        opacity: 0;
+    }
+[data-nav]::after:hover {
+        top: 0;
+        left: 0;
+        width: .75rem;
+        height: .75rem;
+        transform: scale(0.5);
+        border: .125rem solid #fe6000;
+        opacity: 0;
+    }
+}
+
+
+/* .frame-browser-label .tns-carousel-label {
+    display: none;
+} */
+
+.text-underline::after {
+    position: absolute;
+    content: "";
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 5rem;
+    height: 3px;
+    background-color: var(--bs-danger);
+}
+
+
+
+/* Overlay Text */
+.modal-overlay {
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Adjust height as needed */
+    /* background: rgba(245, 243, 243, 0.288); */
+    /* Dark semi-transparent background */
+
+    display: flex;
+    align-items: center;
+
+    text-align: center;
+    z-index: 1040;
+    /* Ensure it appears above other content */
+}
+
+.overlay-text {
+    font-size: 16px;
+    color: #fff;
+    font-weight: bold;
+    padding: 4rem 0;
+    background-color: #2b2929c4;
+}
+
+.bg-faded-primary {
+    background-color: #E6BDFE !important;
+}
+
+.bg-secondary {
+    background-color: #F5F5F5;
+}
+
+.navbar-brand {
+    width: auto;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+.navbar-brand img {
+    height: 80px; /* Let it fill the navbar height */
+    width: auto;
+}
+.logo-default img {
+    height: 45px; /* Reduced size for logopra1.png */
+}
+.logo-stuck img {
+    transform: scale(3); /* Magnify the image by 3x to bypass the huge transparent padding */
+    transform-origin: left center; /* Keeps the logo anchored to the left */
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: var(--text-primary);
+}
+
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .nav-item.active>.nav-link:not(.disabled) {
+        color: #ffee00;
+    }
+}
+
+.pralekh-logo,
+.display-6 {
+    color: var(--text-primary)
+}
+
+@media (min-width: 992px) {
+    [data-nav]::after {
+        border: .125rem solid #ffee00;
+    }
+}
+
+@media (min-width: 992px) {
+    [data-nav]::before {
+        background-color: #ffee00;
+    }
+}
+
+.pralekh-home-para {
+    color: var(--bs-gray-dark) !important;
+}
+
+.bg-purple {
+    background-color: var(--text-primary);
+}
+
+.purple-text {
+    color: var(--text-primary);
+}
+
+.text-dark-black {
+    color: var(--bs-gray-dark);
+}
+
+.text-yellow {
+    color: #ffee00;
+}
+
+.text-yellow-footer {
+    color: #E3C038;
+}
+
+.btn-purple {
+    color: #fff;
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+    box-shadow: unset;
+    border-radius: 8px;
+}
+
+.btn-purple:hover {
+    background-color: #E3C038;
+    border-color: #E3C038;
+    color: #000;
+    box-shadow: unset;
+}
+
+.btn-yellow {
+    color: #000;
+    background-color: #E3C038;
+    border-color: #E3C038;
+    box-shadow: unset;
+}
+
+.footer-bg-color {
+    background-color: #151515;
+}
+
+.bg-light-purple {
+    background-color: #E6BDFE;
+}
+
+.download-link-pralekh {
+    cursor: pointer;
+    opacity: 0.9;
+    width: 200px;
+    /* height: 100px; */
+    /* height: 100px; */
+}
+
+.download-link-pralekh img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.download-link-pralekh:hover {
+    opacity: 1;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--text-primary)
+}
+
+.accordion-button:hover {
+    color: var(--bs-gray);
+    /* text-shadow: rgb(143, 36, 36); */
+}
+
+.bs-outline.bs-light:hover {
+    background-color: #fff;
+    color: var(--text-primary);
+}
+
+.why-choose-us {
+    text-align: center;
+    color: var(--bs-dark);
+    text-decoration: none;
+}
+
+.why-choose-us:hover {
+    text-decoration: none;
+    color: var(--bs-gray);
+}
+
+.nav-link {
+    font-size: 0.9125rem;
+}
+
+.nav-link:hover {
+    color: var(--bs-gray) !important;
+}
+
+.navbar-nav .nav-link.active {
+    color: #ffee00 !important;
+}
+
+.our-values {
+    padding: 2rem 1rem;
+}
+
+
+
+
+
+.our-moto-points {
+    width: 100%;
+    /* display: flex;
+   justify-content: center; */
+    text-align: left;
+    /* padding: 1rem 6rem; */
+}
+
+.our-moto-points p strong {
+    color: var(--bs-dark);
+    font-weight: 700;
+}
+
+/* Pricing Page */
+.bg-white {
+    background-color: #fff !important;
+}
+
+.separator-top {
+    padding: 4rem 0rem;
+}
+
+.separated {
+    margin-top: 3rem;
+}
+
+.feature-square {
+    width: 100%;
+    height: 300px;
+    border: 1px solid #e5e5e5;
+}
+
+.feature-square:hover {
+    background-color: #f5f5f5;
+}
+
+.feature-square div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 4rem;
+}
+
+.feature-square .feature-title {
+    text-decoration: none !important;
+    font-size: 1.1rem;
+    display: flex;
+    margin-top: 1rem;
+}
+
+.feature-square .feature-title:hover {
+    text-decoration: none !important;
+}
+
+.gutter-0 {
+    padding: 1px 1px 0 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.gutter-0>* {
+    padding: 0;
+    margin: -1px -1px 0 0 !important;
+}
+
+.card-price {
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-price:hover {
+    transform: translateY(-10px);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pricing-logo {
+    width: 180px;
+    height: 180px;
+
+}
+
+.card-title {
+    margin-top: 1rem;
+    font-size: 1.4rem;
+}
+
+.pricing-items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+}
+
+.pricing-items-1 {
+    font-weight: 600;
+}
+
+.card-footer {
+    padding: 2rem;
+    text-align: center;
+    color: var(--bs-dark);
+    text-decoration: none !important;
+}
+
+.card-footer:hover {
+    background-color: var(--text-primary);
+    color: #fff;
+}
+
+.pricing-amt {
+    font-size: 2rem;
+    font-weight: 500 !important;
+
+    /* color: var(--bs-dark); */
+}
+
+.pricing-icon {
+    margin-left: 2rem;
+    font-size: 1.3rem;
+}
+
+.pricing-btn {
+    color: #fff;
+    background-color: var(--text-primary);
+    border-color: var(--text-primary);
+    box-shadow: unset;
+}
+
+
+
+.llp-card {
+    border: 1px solid #E5E5E5;
+    padding: 1rem;
+}
+
+.llp-card span {
+    color: var(--bs-dark);
+    font-weight: 500;
+}
+
+.llp-card .svg-icon {
+    width: 80px !important;
+    height: 80px !important;
+}
+
+.llp-card .svg-icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.llp-card .icon-1 {
+    width: 120px !important;
+    height: 120px !important;
+}
+
+.llp-card .llp-head {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--bs-dark);
+    margin-top: 1.3rem;
+}
+
+.llp-card p {
+    color: var(--bs-gray);
+    font-weight: 400;
+    font-size: 1.1rem;
+    margin-top: 0.6rem;
+}
+
+small {
+    font-weight: 500;
+    color: #9C99A6;
+    margin-bottom: 0.5rem;
+}
+
+.blank-sec {
+    padding: 3.5rem 0;
+}
+
+.cta-section {
+    width: 100%;
+    padding: 7rem 0rem;
+    background-color: #F5F5F5;
+}
+
+.cta-section .eyebrow {
+    font-weight: 500;
+    color: var(--bs-dark);
+    text-transform: uppercase;
+    margin-bottom: 2rem !important;
+}
+
+.cta-section h2 {
+    margin-top: 1.5rem !important;
+    font-size: 3rem;
+    font-weight: 400;
+    color: var(--bs-dark);
+}
+
+.btn-white {
+    background: #FFFFFF;
+    padding: 1rem 1.5rem;
+    color: var(--bs-dark);
+    border-radius: 28px;
+}
+
+.app-download-sec {
+    padding: 8rem 0;
+}
+
+.app-download-bg {
+    background-color: #F5F2F5;
+}
+
+.app-download-sec .card-app-download {
+    padding: 1.5rem 1.2rem !important;
+    box-shadow: 0px 6px 12px rgba(14, 13, 13, 0.1);
+
+
+}
+
+.app-download-sec h2 {
+    font-size: 2.6rem;
+    font-weight: 400;
+    color: var(--bs-dark);
+    margin-bottom: 2.5rem;
+}
+
+.app-download-sec span {
+    margin: 1.5rem 0rem;
+    display: flex;
+    align-items: center !important;
+}
+
+.app-download-sec h4 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--bs-dark);
+}
+
+.app-download-sec p {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.app-download-sec p b {
+    color: var(--bs-dark);
+}
+
+.app-download-btn {
+    padding: 1rem 2rem;
+
+}
+
+
+
+
+/* llp registration */
+.Benefits {
+    padding: 5rem 0rem;
+}
+
+.Benefits h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+.individuals-service {
+    padding: 6rem 0rem;
+}
+
+.individuals-service h5 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--bs-dark);
+}
+
+.individuals-service .list-group-line .list-group-item:not(:first-child)::before {
+    position: absolute;
+    top: 0;
+    content: "";
+    display: block;
+    width: 25%;
+    height: 1px;
+    background: #e5e5e5;
+}
+
+.individuals-service .list-group-line .list-group-item {
+    border: none;
+    color: var(--bs-dark);
+    font-weight: 500;
+    margin-bottom: 1rem;
+    background: transparent;
+}
+
+.individuals-service p b {
+    color: var(--bs-dark);
+}
+
+.text-bs-dark {
+    color: var(--bs-dark);
+}
+
+.individuals-service .list-group-line {
+    padding: 0;
+    margin: 0;
+}
+
+.background-color-grey-bg {
+    background-color: #F5F5F5;
+}
+
+.btn-llp {
+    width: 180px;
+    padding: 0.8rem 0.5rem;
+    background-color: transparent;
+    border: 1px solid #FFFFFF;
+    justify-content: center;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.btn-llp:hover {
+    background-color: #fff;
+}
+
+.indivisual-btn {
+    display: flex;
+    justify-content: center;
+}
+
+/* llp registration */
+
+
+
+@media screen and (min-width: 990px) and (max-width: 1400px) {
+    .desktop-banner-img {
+        min-height: 60vh;
+    }
+}
+
+#popNotification .modal-header::after {
+    display: none !important;
+}
+
+#popNotification .modal-header {
+    padding: 1.25rem;
+}
+
+#popNotification .modal-body {
+    padding: 1.25rem;
+
+}
+
+
+
+.feature-service-btn {
+    margin-top: 2rem;
+}
+
+.mean-sec-head {
+    font-weight: 700;
+    font-size: 2.1rem;
+    color: var(--text-primary);
+}
+
+.sub-head-sec {
+    font-weight: 600;
+    font-size: 1.8rem;
+    color: var(--bs-dark);
+}
+
+.para-color {
+    color: #5b5b5c;
+    /* font-weight: 500; */
+}
+
+.service-disc:hover{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: none;
+}
+/* .playstore-img{
+    width: 100% !important;
+    height: 100px !important;
+}
+.playstore-img img{
+    width: 100%;
+    height: 80px;
+} */
+.btn-scroll-top{
+    background-color: var(--yellow-color);
+}
+.btn-scroll-top:hover{
+    background-color: var(--bs-yellow);
+}
+
+.bs-outline img {
+    width: 207px;
+    height: 80px;
+    object-fit: cover;
+}
+@media screen and (max-width: 991px) {
+    .scroll-label {
+        font-size: 0.5rem !important;
+    }
+
+    .navbar-toggler {
+        padding: 0.75rem 0rem !important;
+    }
+
+    .feature-head {
+        margin-bottom: 1.5rem;
+    }
+
+    .navbar-brand {
+        width: auto;
+        height: 60px;
+    }
+    .navbar-brand img {
+        height: 60px;
+        margin-left: 0;
+    }
+    .logo-default img {
+        height: 35px; /* Reduced size on mobile */
+    }
+    .logo-stuck img {
+        transform: scale(3.5); /* Slightly more scaling on mobile since the container is smaller */
+        transform-origin: left center;
+    }
+
+    .navbar-toggler-icon {
+        margin-left: 1rem;
+    }
+
+    .feature-service-btn {
+        margin-top: 0rem;
+    }
+
+    .download-link-pralekh {
+        width: 156px;
+        height: 83px;
+    }
+
+    .download-link-pralekh img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        /* object-fit: cover; */
+    }
+
+    .pricing-title-headline {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .pricing-title-headline h2{
+        text-align: center;
+    }
+    .plan-sec-card{
+        margin-top: 1rem;
+    }
+    .feature-square{
+        padding: 2rem;
+    }
+    .feature-square img{
+        width: 100%;
+        height: 125px;
+    }
+    .mobile-center-text{
+        text-align: center;
+    }
+}
+
+/* Dark Theme Overrides */
+body, .bg-body, .bg-secondary, .bg-faded-primary, .background-color-grey-bg, .cta-section, .app-download-bg {
+    background: radial-gradient(circle at center, #563194 0%, #2d1750 80%) !important;
+    color: #ffffff !important;
+}
+
+.bg-light, .bg-white, .llp-card, .feature-square {
+    background-color: #2d1750 !important;
+    color: #ffffff !important;
+    border-color: #402371 !important;
+}
+
+.text-dark-black, .text-bs-dark, .card-title, h1, h2, h3, h4, h5, h6, p, .nav-link, .llp-head, .text-muted {
+    color: #ffffff !important;
+}
+
+.navbar-stuck .btn-outline-light {
+    color: var(--text-primary) !important;
+    border-color: var(--text-primary) !important;
+}
+
+.navbar-stuck .btn-outline-light:hover {
+    color: #ffffff !important;
+    background-color: var(--text-primary) !important;
+}
+
+/* Pralekh Redesign Custom Styles */
+.pralekh-card {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 1rem !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.pralekh-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+
+.pralekh-text-orange {
+    color: #ffc107 !important;
+    transition: color 0.3s ease;
+}
+.pralekh-text-orange:hover {
+    color: #fe6000 !important;
+}
+
+.pralekh-bg-orange {
+    background-color: #ffc107 !important;
+    transition: background-color 0.3s ease;
+}
+.pralekh-bg-orange:hover {
+    background-color: #fe6000 !important;
+}
+
+.pralekh-bg-orange-subtle {
+    background-color: rgba(253, 126, 20, 0.1) !important;
+}
+
+.pralekh-border-orange {
+    border-color: #ffc107 !important;
+    transition: border-color 0.3s ease;
+}
+.pralekh-border-orange:hover {
+    border-color: #fe6000 !important;
+}
+
+.pralekh-btn-orange {
+    background-color: #ffc107 !important;
+    border-color: #ffc107 !important;
+    color: #000000 !important;
+    transition: all 0.3s ease;
+}
+
+.pralekh-btn-orange:hover {
+    background-color: #fe6000 !important;
+    border-color: #fe6000 !important;
+    color: #ffffff !important;
+}
+
+.pralekh-badge {
+    background-color: rgba(25, 135, 84, 0.15) !important;
+    color: #20c997 !important;
+    border: 1px solid rgba(32, 201, 151, 0.5) !important;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.pralekh-hero-title {
+    color: #ffffff !important;
+    font-weight: 800 !important;
+}
+
+.pralekh-nav-tab.active {
+    color: #ffc107 !important;
+    border-bottom: 2px solid #ffc107 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+.pralekh-nav-tab:hover {
+    color: #fe6000 !important;
+    border-bottom-color: #fe6000 !important;
+}
+
+.pralekh-nav-tab {
+    color: rgba(255, 255, 255, 0.6) !important;
+    border: none !important;
+}
+
+.pralekh-trust-icon  {
+    font-size: 2rem;
+    color: #ffc107;
+    margin-bottom: 1rem;
+}
+.pralekh-trust-icon:hover {
+    font-size: 2rem;
+    color: #fe6000;
+    margin-bottom: 1rem;
+}
+
+.pralekh-step-number {
+    font-size: 4.5rem;
+    font-weight: 800;
+    color: rgba(253, 126, 20, 0.2);
+    margin-bottom: 1rem;
+}
+
+.pralekh-section-heading {
+    color: #ffc107 !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 1px;
+}
+.pralekh-section-heading:hover {
+    color: #fe6000 !important;
+}
+
+.pralekh-mockup-container {
+    width: 320px;
+    height: 640px;
+    background-color: rgba(255,255,255,0.05);
+    border-radius: 40px;
+    margin: 0 auto;
+    border: 8px solid rgba(255,255,255,0.1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(253, 126, 20, 0.2);
+}
+
+.pralekh-mockup-notch {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 25px;
+    background: rgba(255,255,255,0.1);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+/* Logo Switching Logic */
+.logo-stuck {
+    display: none !important;
+}
+
+/* Pricing Cards Styling */
+.pralekh-pricing-card {
+    background-color: #223354 !important; /* Slightly darker blue */
+    transition: all 0.3s ease-in-out;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.pralekh-pricing-card:hover {
+    background-color: #2e416a !important; /* Slightly darker hover blue */
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+
+/* Custom Offcanvas Mobile Menu Theme */
+@media (max-width: 991.98px) {
+    .offcanvas {
+        background-color: #430046 !important;
+        color: #ffffff !important;
+    }
+
+    .offcanvas .nav-link,
+    .offcanvas .nav-item,
+    .offcanvas .dropdown-item,
+    .offcanvas-body,
+    .navbar-light .offcanvas .navbar-nav .nav-link,
+    .navbar-light .offcanvas .navbar-nav .nav-item.active .nav-link,
+    .navbar-light .offcanvas .navbar-nav .nav-link:hover,
+    .navbar-light .offcanvas .navbar-nav .nav-link:focus {
+        color: #ffffff !important;
+        background-color: transparent !important;
+    }
+
+    .offcanvas .dropdown-item:hover {
+        background-color: #2e416a !important;
+        color: #ffffff !important;
+    }
+
+    .offcanvas .btn-close {
+        filter: invert(1) grayscale(100%) brightness(200%);
+    }
+}
+
+/* Glassy Finish for Scrolled Header */
+.navbar-stuck {
+    background-color: rgba(45, 23, 80, 0.75) !important; /* Premium glassy dark purple */
+    backdrop-filter: blur(15px) saturate(180%);
+    -webkit-backdrop-filter: blur(15px) saturate(180%);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* --- RESTORED CSS & NEW POPPINS FONT OVERRIDE --- */
+
+.navbar-light .navbar-nav .nav-link, .accordion-button {
+    color: #ffffff !important;
+}
+
+/* Global Font Override */
+body, h1, h2, h3, h4, h5, h6, p, a, span, div, button, input, select, textarea, .display-1, .display-2, .display-3, .display-4, .display-5, .display-6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.navbar-stuck .navbar-nav .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar-stuck .navbar-nav .nav-link:hover {
+    color: #fe6000 !important;
+}
+
+.navbar-stuck .navbar-nav .nav-item.active > .nav-link  {
+    color: #ffc107 !important;
+}
+.navbar-stuck .navbar-nav .nav-item.active > .nav-link:hover {
+    color: #fe6000 !important;
+}
+
+.brand-text-pra {
+    color: #ffffff !important;
+}
+
+.navbar-stuck .brand-text-pra {
+    color: #ffffff !important;
+}
+
+/* Ensure mobile toggler icon is white on glassy dark background */
+.navbar-stuck .navbar-toggler-icon {
+    filter: invert(1) grayscale(100%) brightness(200%) !important;
+}
+
+/* --- RESTORED CSS & NEW HOVER STATES --- */
+
+.btn-primary {
+    color: #000;
+    background-color: #ffc107;
+    border-color: #ffc107;
+    box-shadow: unset;
+}
+
+.text-primary {
+    color: #ffc107 !important;
+}
+.text-primary:hover {
+    color: #fe6000 !important;
+}
+
+.btn-primary:hover {
+    color: #fff;
+    background-color: #fe6000 !important;
+    border-color: #fe6000 !important;
+}
+
+.accordion-button:hover {
+    color: #fe6000 !important;
+}
+
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-nav .nav-item:hover>.nav-link:not(.disabled) {
+        color: #fe6000 !important;
+    }
+}
+
+.navbar-stuck .navbar-nav .nav-link:hover {
+    color: #fe6000 !important;
+}
+
+a:hover, .nav-link:hover {
+    color: #fe6000;
+}
+
+/* --- RESTORED ACCIDENTALLY DELETED CSS --- */
+
+a  {
+    color: #ffc107;
+    text-decoration: none;
+}
+/* --- RESTORED ACCIDENTALLY DELETED CSS --- */
+
+a:hover {
+    color: #fe6000;
+    text-decoration: none;
+}
+
+.accordion-button:not(.collapsed)  {
+    color: #ffc107;
+    background-color: transparent;
+    box-shadow: inset 0 -1px 0 #e9e9f2;
+}
+.accordion-button:not(.collapsed):hover {
+    color: #fe6000;
+    background-color: transparent;
+    box-shadow: inset 0 -1px 0 #e9e9f2;
+}
+
+/* Card Hover Animation */
+.card-hover {
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+.card-hover:hover {
+    border-color: rgba(254, 96, 0, 0.4) !important;
+    box-shadow: rgba(254, 96, 0, 0.15) 0px 12px 40px !important;
+    transform: translateY(-5px) !important;
+}
+
+/* =====================================================
+   MOBILE FRIENDLY FIXES — PRALEKH
+   ===================================================== */
+
+/* --- 1. Footer Social Icons: Premium Circular Style (all screens) --- */
+footer .btn-social {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50% !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.3) !important;
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    color: rgba(255, 255, 255, 0.75) !important;
+    font-size: 1rem !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+}
+
+footer .btn-social:hover {
+    border-color: #fe6000 !important;
+    background-color: rgba(254, 96, 0, 0.15) !important;
+    color: #fe6000 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(254, 96, 0, 0.25) !important;
+}
+
+footer .btn-social i,
+footer .btn-social .ai-facebook,
+footer .btn-social .ai-twitter,
+footer .btn-social .ai-instagram {
+    font-size: 0.95rem !important;
+    line-height: 1 !important;
+}
+
+/* Social icons centered on mobile */
+@media (max-width: 767.98px) {
+    footer .d-flex.justify-content-center.mt-4 {
+        justify-content: center !important;
+    }
+}
+
+
+
+/* --- 2. How It Works Mobile: Creative numbered steps with gradient badges --- */
+@media (max-width: 767.98px) {
+    /* Make the step cards have a left orange accent bar on mobile */
+    section .row.align-items-center.mb-5 .pralekh-card,
+    section .row.align-items-center.mb-5 .card.pralekh-card {
+        border-left: 4px solid #fe6000 !important;
+        border-radius: 0 1rem 1rem 0 !important;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Show the large faded step number beautifully on mobile */
+    .d-md-none.fw-bold.pralekh-text-orange.opacity-40 {
+        font-size: 2.5rem !important;
+        font-weight: 900 !important;
+        line-height: 1 !important;
+        letter-spacing: -2px;
+        color: rgba(254, 96, 0, 0.35) !important;
+        margin-bottom: 0.5rem !important;
+        display: block !important;
+    }
+
+    /* Step card title on mobile: make orange title pop */
+    section .row.align-items-center.mb-5 .pralekh-card h3.pralekh-text-orange,
+    section .row.align-items-center.mb-5 .card.pralekh-card h3.pralekh-text-orange {
+        font-size: 1rem !important;
+        font-weight: 700 !important;
+        margin-bottom: 0.4rem !important;
+    }
+
+    /* Step card body paragraph: slightly muted */
+    section .row.align-items-center.mb-5 .pralekh-card p,
+    section .row.align-items-center.mb-5 .card.pralekh-card p {
+        font-size: 0.85rem !important;
+        line-height: 1.6 !important;
+    }
+
+    /* Connecting line hidden on mobile (already d-none d-md-block), ensure it */
+    .position-relative > .d-none.d-md-block {
+        display: none !important;
+    }
+
+    /* Add a subtle vertical connector between steps on mobile */
+    section .row.align-items-center.mb-5 {
+        position: relative;
+    }
+
+    section .row.align-items-center.mb-5::after {
+        content: '';
+        display: block;
+        width: 2px;
+        height: 30px;
+        background: linear-gradient(to bottom, rgba(254,96,0,0.4), transparent);
+        margin: 0 auto;
+        position: relative;
+    }
+
+    section .row.align-items-center.mb-5:last-child::after {
+        display: none;
+    }
+
+    /* How It Works section heading centered mobile */
+    section .text-center.mb-6 h2.display-4 {
+        font-size: 1.8rem !important;
+    }
+
+    section .text-center.mb-6 .pralekh-section-heading {
+        font-size: 0.75rem !important;
+    }
+}
+
+/* --- 3. Welcome Popup: Dark Purple Theme instead of white --- */
+#popNotification .modal-content {
+    background-color: #1a0f35 !important;
+    border: 1px solid rgba(254, 96, 0, 0.3) !important;
+    border-radius: 1.25rem !important;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6) !important;
+    color: #ffffff !important;
+}
+
+#popNotification .modal-header {
+    background: linear-gradient(135deg, #2d1750 0%, #1a0f35 100%) !important;
+    border-bottom: 1px solid rgba(254, 96, 0, 0.2) !important;
+    border-radius: 1.25rem 1.25rem 0 0 !important;
+    padding: 1.25rem 1.5rem !important;
+}
+
+#popNotification .modal-header h3.modal-title {
+    color: #ffc107 !important;
+    font-weight: 700 !important;
+}
+
+#popNotification .modal-body {
+    background-color: #1a0f35 !important;
+    border-radius: 0 0 1.25rem 1.25rem !important;
+    padding: 1.5rem !important;
+}
+
+#popNotification .modal-body h5 {
+    color: #ffffff !important;
+}
+
+#popNotification .modal-body b.text-primary {
+    color: #fe6000 !important;
+}
+
+#popNotification .btn-close-black {
+    filter: invert(1) brightness(200%) !important;
+}
+
+/* --- 4. Dark Matte Form Input Fields (Contact & Partner pages) --- */
+/* Remove shiny/light bg-secondary Bootstrap look */
+.form-control.bg-secondary,
+.form-select.bg-secondary {
+    background-color: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    color: #ffffff !important;
+    border-radius: 0.6rem !important;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.form-control.bg-secondary::placeholder,
+.form-select.bg-secondary option:disabled {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.form-control.bg-secondary:focus,
+.form-select.bg-secondary:focus {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border-color: #fe6000 !important;
+    box-shadow: 0 0 0 3px rgba(254, 96, 0, 0.15) !important;
+    color: #ffffff !important;
+    outline: none !important;
+}
+
+/* Select dropdown options dark */
+.form-select.bg-secondary option {
+    background-color: #1a0f35 !important;
+    color: #ffffff !important;
+}
+
+/* Form labels */
+.card-body .form-label.fw-medium.text-white {
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-size: 0.85rem !important;
+    margin-bottom: 0.4rem !important;
+    letter-spacing: 0.3px !important;
+}
+
+/* Card body containing forms — ensure dark bg */
+.card-body[style*="background-color: #1a1e29"] {
+    background-color: #160d2e !important;
+}
+
+/* --- 5. General Mobile Improvements --- */
+@media (max-width: 575.98px) {
+    /* Hero heading font size reduction */
+    .display-3 {
+        font-size: 2rem !important;
+    }
+
+    .display-4 {
+        font-size: 1.6rem !important;
+    }
+
+    /* Service tabs wrapping — allow horizontal scroll */
+    .service-tabs-wrapper .d-inline-flex {
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        padding-bottom: 4px !important;
+        width: 100% !important;
+        display: flex !important;
+    }
+
+    .service-tabs-wrapper {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        padding-bottom: 4px !important;
+    }
+
+    /* How it works sofa section heading responsive */
+    .fs-lg {
+        font-size: 1rem !important;
+    }
+
+    /* Trusted strip — stack on very small screens */
+    section .d-flex.flex-wrap.justify-content-center {
+        gap: 0.5rem !important;
+    }
+}
+

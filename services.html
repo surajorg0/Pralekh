@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Welcome to Pralekh | Transparent Deal</title>
+<!-- SEO Meta Tags-->
+<meta content="Get Your Documentation Done Easily." name="description"/>
+<meta content="Pralekh , Document" name="keywords"/>
+<meta content="" name="author"/>
+<!-- Viewport-->
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<!-- Favicon and Touch Icons-->
+<link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link color="#5bbad5" href="safari-pinned-tab.svg" rel="mask-icon"/>
+<meta content="#766df4" name="msapplication-TileColor"/>
+<meta content="#ffffff" name="theme-color"/>
+<!-- Page loading styles-->
+<style>
+    .page-loading {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-transition: all .4s .2s ease-in-out;
+      transition: all .4s .2s ease-in-out;
+      background-color: #fff;
+      opacity: 0;
+      visibility: hidden;
+      z-index: 9999;
+    }
+
+    .page-loading.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .page-loading-inner {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      -webkit-transform: translateY(-50%);
+      transform: translateY(-50%);
+      -webkit-transition: opacity .2s ease-in-out;
+      transition: opacity .2s ease-in-out;
+      opacity: 0;
+    }
+
+    .page-loading.active>.page-loading-inner {
+      opacity: 1;
+    }
+
+    .page-loading-inner>span {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: normal;
+      color: #737491;
+    }
+
+    .page-spinner {
+      display: inline-block;
+      width: 2.75rem;
+      height: 2.75rem;
+      margin-bottom: .75rem;
+      vertical-align: text-bottom;
+      border: .15em solid #766df4;
+      border-right-color: transparent;
+      border-radius: 50%;
+      -webkit-animation: spinner .75s linear infinite;
+      animation: spinner .75s linear infinite;
+    }
+
+    @-webkit-keyframes spinner {
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes spinner {
+      100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+<!-- Page loading scripts-->
+<script>
+    // (function () {
+    //   window.onload = function () {
+    //     var preloader = document.querySelector('.page-loading');
+    //     preloader.classList.remove('active');
+    //     setTimeout(function () {
+    //       preloader.remove();
+    //     }, 2000);
+
+
+    //     document.querySelector('#popNotification').modal('show');
+    //   };
+    // })();
+
+  </script>
+<!-- Vendor Styles-->
+<link href="vendor/simplebar/dist/simplebar.min.css" media="screen" rel="stylesheet">
+<link href="vendor/tiny-slider/dist/tiny-slider.css" media="screen" rel="stylesheet">
+<link href="vendor/lightgallery.js/dist/css/lightgallery.min.css" media="screen" rel="stylesheet">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Main Theme Styles + Bootstrap-->
+<link href="css/theme.min.css" media="screen" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" referrerpolicy="no-referrer" rel="stylesheet">
+<link href="css/styles.css" media="screen" rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="css/styles.css"> -->
+<!-- Google tag (gtag.js) -->
+<!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-JRQ7D2JNYS"></script>
+  <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-JRQ7D2JNYS'); </script> -->
+<!-- Google Tag Manager -->
+<!-- <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-52LHZ55Z');</script> -->
+<!-- End Google Tag Manager -->
+</link></link></link></link></head>
+<!-- Body-->
+<body>
+<!-- Google Tag Manager (noscript) -->
+<!-- <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-52LHZ55Z" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript> -->
+<!-- End Google Tag Manager (noscript) -->
+<!-- Page loading spinner-->
+<div class="page-loading active">
+<div class="page-loading-inner">
+<div class="page-spinner"></div><span>Loading...</span>
+</div>
+</div>
+<main class="page-wrapper">
+<!-- Sign In Modal-->
+<div class="modal fade" id="modal-login" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content border-0 overflow-hidden">
+<!-- Overlay for Modal Header -->
+<div class="modal-overlay">
+<p class="overlay-text"> <span class="h3 text-white pb-5">Stay Tuned!</span> <br/> GymCloudSuite is Launching
+              Soon. Get Ready to Elevate Your Fitness/Gym
+              Business</p>
+</div>
+<div class="view show" id="modal-signin-view">
+<div class="modal-header border-0 bg-dark px-4">
+<h4 class="modal-title text-light">Login</h4>
+<button aria-label="btn-close " class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body px-4">
+<p class="fs-ms text-muted">Login in to your account using email and password provided during
+                registration.
+              </p>
+<form class="needs-validation" novalidate="">
+<div class="mb-3">
+<div class="input-group"><i class="ai-mail position-absolute top-50 start-0 translate-middle-y ms-3"></i>
+<input class="form-control rounded" placeholder="Email" required="" type="email"/>
+</div>
+</div>
+<div class="mb-3">
+<div class="input-group"><i class="ai-lock position-absolute top-50 start-0 translate-middle-y ms-3"></i>
+<div class="password-toggle w-100">
+<input class="form-control" placeholder="Password" required="" type="password"/>
+<label aria-label="Show/hide password" class="password-toggle-btn">
+<input class="password-toggle-check" type="checkbox"/><span class="password-toggle-indicator"></span>
+</label>
+</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center mb-3 mb-3">
+<div class="form-check">
+<input class="form-check-input" id="keep-signed" type="checkbox"/>
+<label class="form-check-label fs-sm" for="keep-signed">Keep me signed in</label>
+</div><a class="nav-link-style fs-ms" href="password-recovery.html">Forgot password?</a>
+</div>
+<button class="btn btn-primary d-block w-100" type="submit">Login</button>
+<p class="fs-sm pt-3 mb-0">Don't have an account? <a class="fw-medium" data-view="#modal-signup-view" href="#">Sign up</a></p>
+</form>
+</div>
+</div>
+<div class="view" id="modal-signup-view">
+<div class="modal-header border-0 bg-dark px-4">
+<h4 class="modal-title text-light">Enquiry</h4>
+<button aria-label="btn-close" class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body px-4">
+<p class="fs-ms text-muted">Registration takes less than a minute but gives you full control over your
+                orders.</p>
+<form class="needs-validation" novalidate="">
+<div class="mb-3">
+<input class="form-control" placeholder="Full name" required="" type="text"/>
+</div>
+<div class="mb-3">
+<input class="form-control" placeholder="Email" required="" type="text"/>
+</div>
+<div class="mb-3 password-toggle">
+<input class="form-control" placeholder="Password" required="" type="password"/>
+<label aria-label="Show/hide password" class="password-toggle-btn">
+<input class="password-toggle-check" type="checkbox"/><span class="password-toggle-indicator"></span>
+</label>
+</div>
+<div class="mb-3 password-toggle">
+<input class="form-control" placeholder="Confirm password" required="" type="password"/>
+<label aria-label="Show/hide password" class="password-toggle-btn">
+<input class="password-toggle-check" type="checkbox"/><span class="password-toggle-indicator"></span>
+</label>
+</div>
+<button class="btn btn-primary d-block w-100" type="submit">Sign up</button>
+<p class="fs-sm pt-3 mb-0">Already have an account? <a class="fw-medium" data-view="#modal-signin-view" href="#">Sign in</a></p>
+</form>
+</div>
+</div>
+<div class="modal-body text-center px-4 pt-2 pb-4">
+<hr class="my-0"/>
+<p class="fs-sm fw-medium text-heading pt-4">Or sign in with</p><a class="btn-social bs-facebook bs-lg mx-1 mb-2" href="#"><i class="ai-facebook"></i></a><a class="btn-social bs-twitter bs-lg mx-1 mb-2" href="#"><i class="ai-twitter"></i></a><a class="btn-social bs-instagram bs-lg mx-1 mb-2" href="#"><i class="ai-instagram"></i></a><a class="btn-social bs-google bs-lg mx-1 mb-2" href="#"><i class="ai-google"></i></a>
+</div>
+</div>
+</div>
+</div>
+<!-- Sign In Modal-->
+<!-- Modal Enquiry -->
+<div class="modal fade" id="modal-Enquiry" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+<div class="modal-content border-0">
+<div class="modal-header border-0 bg-purple px-4">
+<h4 class="modal-title text-light">Enquiry Now</h4>
+<button aria-label="btn-close" class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body px-4 py-3">
+<p class="fs-ms text-muted">Please fill out the form below with your personal and business details. This
+              will help us get in touch with you regarding your enquiry.</p>
+<form class="needs-validation" novalidate="">
+<!-- Personal Details -->
+<div class="row g-2 mb-3">
+<h5 class="p-0 mb-0">Personal Details</h5>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="Name" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="Address" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="City" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="District" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="State" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="Pin Code" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="Mobile No" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<input class="form-control form-control-sm" placeholder="Alternate Mobile No (Optional)" type="text"/>
+</div>
+<div class="col-md-12">
+<input class="form-control form-control-sm" placeholder="Email (Optional)" type="email"/>
+</div>
+</div>
+<!-- Business Details -->
+<!-- <div class="row g-2 mb-3">
+                <h5 class="p-0 mb-0">Business Details</h5>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Gym / Fitness Centre Name"
+                    required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Business Address" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="City" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="District" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="State" required>
+                </div>
+                <div class="col-md-6">
+                  <input class="form-control form-control-sm" type="text" placeholder="Pin Code" required>
+                </div>
+                <div class="col-md-12">
+                  <select class="form-control form-control-sm" required>
+                    <option value="" disabled selected>Select Plan</option>
+                    <option value="plan1">Plan 1</option>
+                    <option value="plan2">Plan 2</option>
+                    <option value="plan3">Plan 3</option>
+                  </select>
+                </div>
+              </div> -->
+<!-- Submit Button -->
+<div class="d-flex align-items-center">
+<button class="btn btn-yellow d-block w-60" type="submit">Submit</button>
+<!-- <button class="btn btn-secondary d-block w-100 ms-4" type="submit" disabled>Make Payment</button> -->
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal -->
+<div class="modal fade" id="popNotification" role="dialog" tabindex="-1">
+<div class="modal-dialog" role="document" style="height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column;">
+<div class="modal-content">
+<div class="modal-header d-flex align-items-center position-relative">
+<img alt="Pralekh Logo" src="img/logo/logopra-removebg-preview.png" width="75"/>
+<h3 class="modal-title mx-auto text-center m-0 text-primary" style="position: absolute; left: 50%; transform: translateX(-50%);">Welcome</h3>
+<!-- <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+              </button> -->
+<button aria-label="btn-close " class="btn-close btn-close-black ms-auto" data-bs-dismiss="modal" style="position: relative; z-index: 1;" type="button"></button>
+</div>
+<div class="modal-body">
+<div class="d-flex align-items-center justify-content-center flex-column">
+<h5><span style="color: black;">Download the</span> <b class="text-primary">Pralekh</b> App</h5>
+<div class="d-flex flex-wrap mt-2">
+<a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&amp;pli=1" target="_blank">
+<img alt="" class="mr-1 mb-1 mb-sm-0" src="img/pralekh/Google-play (1).png" width="200"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Navbar (Floating dark)-->
+<!-- Remove "navbar-sticky" class to make navigation bar scrollable with the page.-->
+<header class="header navbar navbar-expand-lg navbar-dark navbar-floating navbar-sticky" data-fixed-element="" data-scroll-header="">
+<div class="container px-0 px-xl-3">
+<button class="navbar-toggler ms-n2 me-2" data-bs-target="#primaryMenu" data-bs-toggle="offcanvas" type="button"><span class="navbar-toggler-icon"></span></button>
+<a class="navbar-brand flex-shrink-0 order-lg-1 mx-auto ms-lg-0 pe-lg-2 me-lg-4" href="index.html" style="display: flex; align-items: center;">
+                    <span class="logo-default" style="display: inline-flex; flex-direction: column; align-items: center; line-height: 1;">
+            <img src="img/logo/logopra1.png" alt="Pralekh">
+          </span>
+                    <span class="logo-stuck" style="display: inline-flex; align-items: center;">
+            <img class="me-2" src="img/logo/logopra-removebg-preview.png" alt="Pralekh">
+                        
+                    </span>
+                </a>
+<div class="d-flex align-items-center order-lg-3 ms-lg-auto">
+<a class="btn pralekh-btn-orange rounded-pill ms-3 d-none d-lg-inline-block px-4" href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&amp;pli=1" target="_blank"><i class="ai-download me-2"></i> Download App</a>
+</div>
+<div class="offcanvas offcanvas-collapse order-lg-2" id="primaryMenu">
+<div class="offcanvas-header navbar-shadow">
+<img src="img/logo/logopra1.png" alt="Pralekh" style="max-height: 40px;" class="mt-1 mb-0">
+<button aria-label="Close" class="btn-close lead" data-bs-dismiss="offcanvas" type="button"></button>
+</div>
+<div class="offcanvas-body">
+<!-- Menu-->
+<ul class="navbar-nav mx-auto w-100 justify-content-center">
+
+                            <li class="nav-item active"><a class="nav-link" href="index.html">How It Works</a></li>
+                            <li class="nav-item"><a class="nav-link" href="why-pralekh-exists.html">Why Pralekh Exists</a></li>
+                            <li class="nav-item"><a class="nav-link" href="become-a-partner.html">Become a Partner</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+<li class="nav-item"><a class="nav-link" href="blogs.html">Blogs</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                <li class="nav-item mt-4 text-center d-lg-none"><a class="btn pralekh-btn-orange rounded-pill px-4" href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank" style="display: block; width: 90%; margin: 0 auto;"><i class="ai-download me-2"></i> Download App</a></li>                
+                
+</ul>
+</div>
+</div>
+</div>
+</header>
+<!-- Page content-->
+<!-- Services section #1 (New Design)-->
+<section class="container py-5 py-md-6 py-lg-7">
+<div class="row pt-2">
+<div class="col-12 mb-4">
+<p class="text-uppercase fw-bold text-primary mb-2" style="letter-spacing: 2px; font-size: 0.8rem; color: #fe6000 !important;">FULL CATALOGUE</p>
+<h2 class="display-4 fw-bold mb-1 pralekh-text-orange" style="letter-spacing: -1px;">All 50+ Services.</h2>
+<h2 class="display-4 fw-bold text-primary mb-4" style="letter-spacing: -1px; color: #fe6000 !important;">Transparent Pricing.</h2>
+<p class="fs-lg text-muted mb-4" style="color: #9CA3AF !important;">Browse every service by category. Each handled by verified local experts.</p>
+</div>
+<!-- Tabs -->
+<div class="col-12 mb-4 service-tabs-wrapper" data-container-id="service-cards-container">
+<div class="d-inline-flex flex-wrap gap-2 p-1 rounded-pill" style="background-color: #1c2230;">
+<button class="btn btn-sm rounded-pill service-tab active border-0 px-4 py-2" data-target="personal-docs" style="background-color: #1a1e29; color: #fe6000 !important;">Personal Documents</button>
+<button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="tax-ca" style="color: #9CA3AF;">Tax &amp; CA</button>
+<button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="legal-docs" style="color: #9CA3AF;">Legal Documents</button>
+<button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="property-docs" style="color: #9CA3AF;">Property Documents</button>
+<button class="btn btn-sm rounded-pill service-tab border-0 px-4 py-2" data-target="rto-services" style="color: #9CA3AF;">RTO Services</button>
+</div>
+</div>
+<div class="col-12 mb-4">
+<p class="text-muted mb-0" style="font-size: 0.9rem; color: #9CA3AF !important;">Handled by: <span class="fw-medium" style="color: #fe6000 !important;">Mahaseva Kendra</span></p>
+</div>
+<!-- Service Cards Container -->
+<div class="col-12">
+<div class="row g-4" id="service-cards-container">
+          <!-- Dynamic service cards will be injected here -->
+</div>
+</div>
+</div>
+</section>
+
+    <!-- Service Documents Modal -->
+    <div class="modal fade" id="serviceDocsModal" tabindex="-1" aria-labelledby="serviceDocsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4" style="background-color: #212634;">
+          <div class="modal-header border-bottom-0 pb-0">
+            <h5 class="modal-title text-white fw-bold fs-4" id="serviceDocsModalTitle">Required Documents</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-3 pb-4">
+            <p class="text-muted fs-sm mb-3">Please ensure you have the following documents ready:</p>
+            <div id="serviceDocsList" class="ps-1">
+                <!-- Documents injected here -->
+            </div>
+            
+            <div class="mt-4 pt-3 border-top" style="border-color: rgba(255,255,255,0.1) !important;">
+                <p class="fs-sm text-light opacity-70 mb-3">Got everything ready?</p>
+                <a href="https://play.google.com/store/apps/details?id=com.msquare.pralekh&pli=1" target="_blank" class="btn pralekh-btn-orange w-100 rounded-pill">
+                    <i class="ai-download me-2"></i> Download App to Proceed
+                </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+</main>
+<!-- Footer-->
+    <footer class="footer pt-5 pb-4" style="background-color: #130927 !important;">
+        <div class="container pb-2 text-center text-md-start">
+            <div class="row pt-md-2 pb-3">
+                
+                <!-- Column 1: Logo & Info -->
+                <div class="col-lg-3 col-md-4 pb-4">
+                    <a class="d-inline-flex align-items-center mb-3 text-decoration-none" href="index.html">
+                        <img src="img/logo/logopra1.png" alt="Pralekh" width="160" class="me-2">
+                    </a>
+                    <p class="fs-sm text-light opacity-70 mb-4 pe-md-3">
+                        One App For All Documents
+                    </p>
+                    <p class="fs-xs text-light opacity-50 mb-1">
+                        Taksons Technologies Pvt. Ltd.
+                    </p>
+                    <p class="fs-xs text-light opacity-50 mb-0">
+                        Pune, Maharashtra
+                    </p>
+                <div class="d-flex mt-4">
+                        <a class="btn-social bs-outline bs-light bs-facebook bs-sm me-2 mb-2" href="#" aria-label="Facebook">
+                            <i class="ai-facebook"></i>
+                        </a>
+                        <a class="btn-social bs-outline bs-light bs-twitter bs-sm me-2 mb-2" href="#" aria-label="Twitter">
+                            <i class="ai-twitter"></i>
+                        </a>
+                        <a class="btn-social bs-outline bs-light bs-instagram bs-sm mb-2" href="https://www.instagram.com/pralekh.app" target="_blank" aria-label="Instagram">
+                            <i class="ai-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Column 2: Services -->
+                <div class="col-lg-3 col-md-3 pt-2 pb-4">
+                    <div class="widget widget-light">
+                        <h5 class="widget-title mb-4 text-white fw-bold">Services</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Personal Documents</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Tax & ITR</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Legal Documents</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="services.html">Property Documents</a></li>
+                            <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="services.html">RTO Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 3: Company -->
+                <div class="col-lg-3 col-md-2 pt-2 pb-4">
+                    <div class="widget widget-light">
+                        <h5 class="widget-title mb-4 text-white fw-bold">Company</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="why-pralekh-exists.html">About Pralekh</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="become-a-partner.html">Become a Partner</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="contact.html">Contact Us</a></li>
+                
+                            <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 4: Legal -->
+                <div class="col-lg-3 col-md-3 pt-2 pb-4">
+                    <div class="widget widget-light">
+                        <h5 class="widget-title mb-4 text-white fw-bold">Legal</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="terms-conditions.html">Terms & Conditions</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="term-and-policy.html">Privacy Policy</a></li>
+                            <li class="mb-3"><a class="nav-link-style nav-link-light fs-sm" href="refund-policy.html">Refund Policy</a></li>
+                            <li class="mb-0"><a class="nav-link-style nav-link-light fs-sm" href="terms-conditions.html">Partner Agreement</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </footer>
+
+<!-- Back to top button--><a class="btn-scroll-top" data-fixed-element="" data-scroll="" href="#top"><span class="btn-scroll-top-tooltip text-muted fs-sm me-2">Top</span><i class="btn-scroll-top-icon ai-arrow-up">
+</i></a>
+<!-- Vendor scrits: js libraries and plugins-->
+<script src="vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="vendor/simplebar/dist/simplebar.min.js"></script>
+<script src="vendor/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+<script src="vendor/tiny-slider/dist/min/tiny-slider.js"></script>
+<script src="vendor/lightgallery.js/dist/js/lightgallery.min.js"></script>
+<script src="vendor/lg-video.js/dist/lg-video.min.js"></script>
+<!-- Main theme script-->
+<script src="js/theme.min.js"></script>
+<script src="js/app.js"></script>
+<script>
+    document.getElementById('openNavBtn').addEventListener('click', function (event) {
+      event.preventDefault(); // Prevent the default link behavior
+  
+      // Check if screen width is less than 992px (Bootstrap's lg breakpoint)
+      if (window.innerWidth < 992) {
+        const offcanvasMenu = new bootstrap.Offcanvas(document.getElementById('primaryMenu'));
+        offcanvasMenu.show();
+      }
+
+      if (window.innerWidth > 992) {
+         window.location.href ='individual.html';
+      }
+    });
+  
+    // Optional: Close the offcanvas when resizing back to desktop view
+    window.addEventListener('resize', function () {
+      if (window.innerWidth >= 992) {
+        const offcanvasElement = document.getElementById('primaryMenu');
+        if (offcanvasElement.classList.contains('show')) {
+          const offcanvasInstance = bootstrap.Offcanvas.getInstance(offcanvasElement);
+          if (offcanvasInstance) offcanvasInstance.hide();
+        }
+      }
+    });
+  </script>
+
+
+  <script src="js/services-data.js"></script>
+  <script src="js/services-renderer.js"></script>
+</body>
+</html>
